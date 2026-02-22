@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#c45a2d" />
+  <title>Meu Cardapio</title>
+  <meta name="description" content="Cardapio online moderno para gerenciar itens de almoco e lanche" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="header-icon" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"/></svg>
+      </div>
+      <div>
+        <h1>Meu Cardapio</h1>
+        <p>Gerencie seus itens de almoco e lanche</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Content -->
+  <main class="content">
+    <!-- Tabs -->
+    <div class="tabs-list" role="tablist" aria-label="Categorias do cardapio">
+      <button class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-almoco" id="tab-almoco" data-tab="almoco">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8.25v-1.5m0 1.5c-1.355 0-2.697.056-4.024.166C6.845 8.51 6 9.473 6 10.608v2.513m6-4.871c1.355 0 2.697.056 4.024.166C17.155 8.51 18 9.473 18 10.608v2.513M15 8.25v-1.5m-6 1.5v-1.5m12 9.75-1.5.75a3.354 3.354 0 0 1-3 0 3.354 3.354 0 0 0-3 0 3.354 3.354 0 0 1-3 0 3.354 3.354 0 0 0-3 0 3.354 3.354 0 0 1-3 0L3 16.5m15-3.379a48.474 48.474 0 0 0-6-.371c-2.032 0-4.034.126-6 .371m12 0c.39.049.777.102 1.163.16 1.07.16 1.837 1.094 1.837 2.175v5.169c0 .621-.504 1.125-1.125 1.125H4.125A1.125 1.125 0 0 1 3 20.625v-5.17c0-1.08.768-2.014 1.837-2.174A47.78 47.78 0 0 1 6 13.12"/></svg>
+        Almoco
+        <span class="tab-badge" id="badge-almoco" style="display:none">0</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-lanche" id="tab-lanche" data-tab="lanche">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 0 1-1.5 1.5H5.25a1.5 1.5 0 0 1-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 1 0 9.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1 1 14.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125Z"/></svg>
+        Lanche
+        <span class="tab-badge" id="badge-lanche" style="display:none">0</span>
+      </button>
+    </div>
+
+    <!-- Almoco Panel -->
+    <div class="tab-panel active" id="panel-almoco" role="tabpanel" aria-labelledby="tab-almoco">
+      <div class="section-bar">
+        <div class="section-info">
+          <div class="section-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8.25v-1.5m0 1.5c-1.355 0-2.697.056-4.024.166C6.845 8.51 6 9.473 6 10.608v2.513m6-4.871c1.355 0 2.697.056 4.024.166C17.155 8.51 18 9.473 18 10.608v2.513M15 8.25v-1.5m-6 1.5v-1.5m12 9.75-1.5.75a3.354 3.354 0 0 1-3 0 3.354 3.354 0 0 0-3 0 3.354 3.354 0 0 1-3 0 3.354 3.354 0 0 0-3 0 3.354 3.354 0 0 1-3 0L3 16.5m15-3.379a48.474 48.474 0 0 0-6-.371c-2.032 0-4.034.126-6 .371m12 0c.39.049.777.102 1.163.16 1.07.16 1.837 1.094 1.837 2.175v5.169c0 .621-.504 1.125-1.125 1.125H4.125A1.125 1.125 0 0 1 3 20.625v-5.17c0-1.08.768-2.014 1.837-2.174A47.78 47.78 0 0 1 6 13.12"/></svg>
+          </div>
+          <span class="section-count" id="count-almoco">0 itens</span>
+        </div>
+        <button class="btn btn-primary" onclick="openAddDialog('almoco')">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+          Adicionar item
+        </button>
+      </div>
+      <div id="list-almoco"></div>
+    </div>
+
+    <!-- Lanche Panel -->
+    <div class="tab-panel" id="panel-lanche" role="tabpanel" aria-labelledby="tab-lanche">
+      <div class="section-bar">
+        <div class="section-info">
+          <div class="section-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 0 1-1.5 1.5H5.25a1.5 1.5 0 0 1-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 1 0 9.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1 1 14.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125Z"/></svg>
+          </div>
+          <span class="section-count" id="count-lanche">0 itens</span>
+        </div>
+        <button class="btn btn-primary" onclick="openAddDialog('lanche')">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+          Adicionar item
+        </button>
+      </div>
+      <div id="list-lanche"></div>
+    </div>
+  </main>
+
+  <!-- Add / Edit Dialog -->
+  <div class="dialog-overlay" id="form-overlay" aria-modal="true" role="dialog" aria-labelledby="form-title">
+    <div class="dialog">
+      <div class="dialog-header">
+        <h2 id="form-title">Novo Item</h2>
+        <p id="form-subtitle">Preencha as informacoes do novo item.</p>
+      </div>
+      <form id="item-form" class="dialog-body" onsubmit="handleFormSubmit(event)">
+        <input type="hidden" id="form-id" />
+        <input type="hidden" id="form-category" />
+        <div class="field">
+          <label for="form-name">Nome do prato *</label>
+          <input type="text" id="form-name" placeholder="Ex: Feijoada completa" required />
+        </div>
+        <div class="field">
+          <label for="form-desc">Descricao</label>
+          <textarea id="form-desc" placeholder="Ex: Feijao preto com carnes, arroz, farofa e couve" rows="3"></textarea>
+        </div>
+        <div class="field">
+          <label for="form-price">Preco (R$)</label>
+          <input type="text" id="form-price" placeholder="Ex: 25,90" inputmode="decimal" />
+        </div>
+      </form>
+      <div class="dialog-footer">
+        <button class="btn btn-outline" type="button" onclick="closeFormDialog()">Cancelar</button>
+        <button class="btn btn-primary" type="submit" form="item-form" id="form-submit-btn">Adicionar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Delete Confirm Dialog -->
+  <div class="dialog-overlay" id="delete-overlay" aria-modal="true" role="alertdialog" aria-labelledby="delete-title">
+    <div class="dialog">
+      <div class="dialog-header">
+        <h2 id="delete-title">Excluir item</h2>
+        <p id="delete-desc">Tem certeza que deseja excluir <strong id="delete-item-name"></strong>? Essa acao nao pode ser desfeita.</p>
+      </div>
+      <div class="dialog-footer" style="padding-top: 20px;">
+        <button class="btn btn-outline" type="button" onclick="closeDeleteDialog()">Cancelar</button>
+        <button class="btn btn-destructive" type="button" onclick="confirmDelete()">Excluir</button>
+      </div>
+    </div>
+  </div>
+<script src="./script.js"></script>
+</body>
+</html>
